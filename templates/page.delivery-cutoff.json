@@ -86,7 +86,7 @@
           "type": "button",
           "settings": {
             "button_label": "SHOP NOW",
-            "button_link": "shopify://collections/fathers-day",
+            "button_link": "shopify://pages/gift-guide",
             "button_style_secondary": false
           }
         }
