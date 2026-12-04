@@ -47,9 +47,58 @@
         "text_BKB4BD",
         "button_qAiDbt"
       ],
-      "name": "t:sections.image-with-text.presets.name",
+      "disabled": true,
+      "name": "FATHERS DAY",
       "settings": {
         "image": "shopify://shop_images/1448_4.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "image_behavior": "none",
+        "content_layout": "overlap",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-055eabee-0096-4320-8a98-d4178b3ba047",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_GHtjd4": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_zfHAGd": {
+          "type": "heading",
+          "settings": {
+            "heading": "Need a gift, fast?",
+            "heading_size": "h1"
+          }
+        },
+        "text_YbRm7J": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Shop our Christmas gift guide for ready-to-ship ideas they'll actually love.</p>",
+            "text_style": "subtitle"
+          }
+        },
+        "button_Dd8AWe": {
+          "type": "button",
+          "settings": {
+            "button_label": "SHOP NOW",
+            "button_link": "shopify://collections/fathers-day",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_zfHAGd",
+        "text_YbRm7J",
+        "button_Dd8AWe"
+      ],
+      "name": "t:sections.image-with-text.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/1448.png",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -67,6 +116,7 @@
   },
   "order": [
     "main",
-    "image_with_text_kKet4F"
+    "image_with_text_kKet4F",
+    "image_with_text_GHtjd4"
   ]
 }
