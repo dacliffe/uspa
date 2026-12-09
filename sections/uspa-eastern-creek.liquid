@@ -75,9 +75,7 @@
 </nav>
 </div>
 <div class="uspa-visit-scene">
-{% if section.settings.storefront != blank %}
-{{ section.settings.storefront | image_url: width: 2200 | image_tag: class: 'uspa-visit-photo', alt: '', fetchpriority: 'high', widths: '600,900,1200,1600,2200', sizes: '100vw' }}
-{% endif %}
+<img class="uspa-visit-photo" src="https://cdn.shopify.com/s/files/1/0268/3771/2953/files/uspa-cheshire-oaks-st-moritz.jpg?v=1796663435" alt="" width="2048" height="1365" fetchpriority="high">
 <div class="uspa-visit-panels">
 <section class="uspa-hero" aria-labelledby="uspa-title">
 <div class="uspa-intro">
@@ -206,4 +204,5 @@
   "max_blocks": 6
 }
 {% endschema %}
+
 
