@@ -1,0 +1,209 @@
+<style>
+.uspa-store{--navy:#10213a;--paper:#f7f4ee;--red:#a82536;--line:#dcd8cf;color:var(--navy);background:white;font:16px/1.6 Arial,sans-serif}
+.uspa-store *{box-sizing:border-box}
+.uspa-store a{color:inherit;text-underline-offset:4px}
+.uspa-store a:focus-visible{outline:3px solid #c05e33;outline-offset:4px}
+.uspa-shell{max-width:1440px;margin:auto;padding:0 clamp(20px,5vw,76px)}
+.uspa-crumb{padding-block:20px;font-size:13px}
+.uspa-crumb span{margin-inline:9px;color:#575e67}
+ .uspa-hero{background:var(--navy);color:white;border-bottom:4px solid var(--red)}
+.uspa-intro{padding:clamp(28px,4vw,56px)}
+.uspa-kicker{display:block;font-size:12px;font-weight:bold;letter-spacing:.16em;text-transform:uppercase;color:#e4e9f0}
+.uspa-store h1,.uspa-store h2{font:400 clamp(29px,3.2vw,45px)/1.1 Georgia,serif;margin:0 0 14px}
+.uspa-store h1{font-size:clamp(39px,5.5vw,75px);letter-spacing:-.035em;margin:8px 0}
+.uspa-intro p{margin:0;color:#e4e9f0}
+.uspa-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.uspa-store .uspa-button{display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:8px;min-height:46px;padding:9px 17px;font-size:14px;font-weight:bold;border:1px solid currentColor;text-decoration:none}
+.uspa-store .uspa-primary{background:white;color:var(--navy);border-color:white}
+.uspa-store .uspa-button:hover{text-decoration:underline}
+.uspa-visit{display:grid;grid-template-columns:1fr 1fr;background:var(--paper)}
+.uspa-visit article{padding:clamp(23px,4vw,48px)}
+.uspa-visit article+article{border-left:1px solid var(--line)}
+.uspa-visit address{margin:0 0 10px;font-style:normal}
+.uspa-hours{margin:0 0 7px}
+.uspa-hours div{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-bottom:1px solid var(--line)}
+.uspa-hours dd{margin:0;text-align:right;font-weight:bold}
+.uspa-link{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:bold}
+.uspa-gallery{padding-block:clamp(28px,4vw,54px)}
+.uspa-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.uspa-photos img{display:block;width:100%;aspect-ratio:1.5;object-fit:cover;background:#e3ddd1}
+@media(max-width:650px){
+.uspa-visit,.uspa-photos{grid-template-columns:1fr}
+.uspa-visit article+article{border-left:0;border-top:1px solid var(--line)}
+}
+.uspa-campaign{padding:clamp(23px,4vw,48px);background:var(--paper)}
+.uspa-campaign .uspa-photos{grid-template-columns:repeat(3,minmax(0,1fr))}
+.uspa-campaign img{height:auto;aspect-ratio:3/4}
+@media(max-width:650px){.uspa-campaign .uspa-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
+.uspa-store .uspa-storefront{display:block;width:100%;height:auto;margin:0 0 16px}
+.uspa-location{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);margin-top:clamp(24px,4vw,54px);background:var(--navy);color:white}
+.uspa-location-copy{align-self:center;padding:clamp(24px,4vw,56px)}
+.uspa-location-copy h2{color:inherit}
+.uspa-location-copy h2::before{content:"";display:block;width:42px;height:3px;margin-bottom:18px;background:#e46b7a}
+.uspa-location-copy p{max-width:42ch;margin:0;color:#e4e9f0}
+.uspa-location-map{min-height:390px;position:relative;background:var(--paper)}
+.uspa-location-map iframe{display:block;position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:730px){.uspa-location{grid-template-columns:1fr}.uspa-location-map{min-height:300px}}
+.uspa-mailing{margin:32px 0 48px;padding:clamp(22px,4vw,48px);background:var(--navy);color:white;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.uspa-mailing h2{color:inherit}.uspa-mailing p{margin:0}.uspa-mailing-action{justify-self:end}@media(max-width:730px){.uspa-mailing-action{justify-self:start}}
+@media(max-width:730px){.uspa-mailing{grid-template-columns:1fr}}
+.uspa-mailing-action{justify-self:stretch}.uspa-mailing label{display:block;margin-bottom:6px;font-weight:bold}.uspa-mailing-row{display:flex;flex-wrap:wrap;gap:8px}.uspa-mailing input{flex:1;min-width:165px;min-height:46px;padding:8px 12px;border:1px solid white;background:white;color:var(--navy)}.uspa-mailing button{cursor:pointer}.uspa-mailing .uspa-mailing-note,.uspa-mailing [role=status]{margin-top:8px;font-size:13px}.uspa-mailing [role=status]:empty{display:none}
+.uspa-visit-scene{position:relative;isolation:isolate;display:grid;align-items:center;min-height:620px;padding:clamp(24px,3vw,48px) clamp(24px,8vw,152px);background:#c9c1b5}
+.uspa-visit-photo{position:absolute;inset:0;z-index:-1;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.uspa-visit-panels{width:clamp(355px,36vw,555px)}
+.uspa-visit-scene .uspa-hero{border-bottom:0;border-left:4px solid var(--red)}
+.uspa-visit-scene .uspa-intro{padding:clamp(16px,2vw,27px)}
+.uspa-visit-scene h1{font-size:clamp(30px,3.1vw,49px)}
+.uspa-visit-scene .uspa-visit{gap:10px;margin-top:10px;background:none;grid-template-columns:minmax(0,4fr) minmax(0,5fr)}
+.uspa-visit-scene .uspa-visit article{padding:clamp(13px,1.6vw,21px);background:var(--paper);border:0}
+.uspa-visit-scene .uspa-visit h2{font-size:clamp(21px,1.75vw,27px)}
+.uspa-visit-scene .uspa-hours{font-size:14px}
+.uspa-visit-scene .uspa-hours div{padding-block:4px}
+@media(max-width:850px){
+  .uspa-visit-scene{display:block;min-height:0;padding:0;background:white}
+  .uspa-visit-photo{position:static;display:block;height:auto;aspect-ratio:3/2;object-position:center}
+  .uspa-visit-panels{width:100%}
+}
+@media(max-width:550px){.uspa-visit-scene .uspa-visit{grid-template-columns:1fr}}
+
+.uspa-store .uspa-button:focus-visible,.uspa-store input:focus-visible{outline:3px solid #c05e33;outline-offset:4px}
+</style>
+<div class="uspa-store">
+<div class="uspa-shell">
+<nav class="uspa-crumb" aria-label="Breadcrumb">
+<a href="{{ routes.root_url }}">Home</a><span aria-hidden="true">/</span><span aria-current="page">Eastern Creek</span>
+</nav>
+</div>
+<div class="uspa-visit-scene">
+{% if section.settings.storefront != blank %}
+{{ section.settings.storefront | image_url: width: 2200 | image_tag: class: 'uspa-visit-photo', alt: '', fetchpriority: 'high', widths: '600,900,1200,1600,2200', sizes: '100vw' }}
+{% endif %}
+<div class="uspa-visit-panels">
+<section class="uspa-hero" aria-labelledby="uspa-title">
+<div class="uspa-intro">
+<span class="uspa-kicker">ECQ Outlet</span>
+<h1 id="uspa-title">U.S. Polo Assn. Eastern Creek</h1>
+<p>Eastern Creek, NSW</p>
+<div class="uspa-actions">
+<a class="uspa-button uspa-primary" href="{{ section.settings.directions_url | escape }}">Get directions <span aria-hidden="true">↗</span></a>
+<a class="uspa-button" href="#uspa-location-title">View map</a>
+</div>
+</div>
+</section>
+<section class="uspa-visit" id="uspa-visit" aria-label="Plan your visit">
+<article>
+<h2>Store details</h2>
+<address><strong>Shop 3215, ECQ Outlet</strong><br>159 Rooty Hill Road South<br>Eastern Creek NSW 2766</address>
+<a class="uspa-link" href="mailto:customerservice@uspoloassn.com.au">Email customer service</a>
+
+</article>
+<article>
+<h2>Opening hours</h2>
+<dl class="uspa-hours">
+{% assign days = 'Monday,Tuesday,Wednesday,Thursday,Friday,Saturday,Sunday' | split: ',' %}
+{% assign hours = '10am–6pm,10am–6pm,10am–6pm,10am–7pm,10am–7pm,9am–5pm,9am–5pm' | split: ',' %}
+{% for day in days %}
+<div><dt>{{ day }}</dt><dd>{{ hours[forloop.index0] }}</dd></div>
+{% endfor %}
+</dl>
+<small>Hours may vary on public holidays.</small>
+</article>
+</section>
+</div>
+</div>
+<div class="uspa-shell">
+<section class="uspa-location" aria-labelledby="uspa-location-title">
+  <div class="uspa-location-copy">
+    <h2 id="uspa-location-title">About our Eastern Creek store</h2>
+    <p>Visit our first Australian store at Eastern Creek Quarter. Discover polo shirts, casual layers and everyday favourites for men, women and kids.</p>
+    <div class="uspa-actions">
+      <a class="uspa-button uspa-primary" href="/collections/apd30">Discover new arrivals</a>
+      <a class="uspa-button" href="{{ section.settings.directions_url | escape }}">Open in Maps <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <div class="uspa-location-map">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous"><style>.uspa-location-map #uspa-au-single-map{position:absolute;inset:0;width:100%;height:100%;z-index:0}.uspa-location-map .uspa-single-fallback{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:18px;text-align:center;color:#10213a}.uspa-location-map .uspa-single-fallback[hidden]{display:none}.uspa-location-map .uspa-single-pin{background:#10213a;border:2px solid white;border-radius:50%;box-shadow:0 1px 5px #0007}.uspa-location-map .uspa-single-label{background:#10213a;color:white;border-color:#10213a;font-weight:700}</style><div id="uspa-au-single-map" role="region" aria-label="U.S. Polo Assn. store map"></div><p class="uspa-single-fallback"><a href="{{ section.settings.directions_url | escape }}">Get directions to U.S. Polo Assn.</a></p><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script><script>(()=>{const node=document.getElementById('uspa-au-single-map');if(!node||!window.L||node.classList.contains('leaflet-container'))return;const point=[-33.7853061,150.8545183];const map=L.map(node,{scrollWheelZoom:false,maxZoom:15}).setView(point,15);map.attributionControl.setPrefix(false);const tiles=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',referrerPolicy:'strict-origin-when-cross-origin'});tiles.once('tileload',()=>{node.nextElementSibling.hidden=true;});tiles.addTo(map);L.marker(point,{title:'U.S. Polo Assn.',alt:'U.S. Polo Assn.',icon:L.divIcon({className:'uspa-single-pin',iconSize:[22,22]})}).addTo(map).bindTooltip('U.S. Polo Assn.',{permanent:true,direction:'top',offset:[0,-12],opacity:1,className:'uspa-single-label'});})();</script>
+  </div>
+</section>
+<section class="uspa-gallery" aria-labelledby="uspa-inside">
+<h2 id="uspa-inside">Our store</h2>
+{% if section.settings.storefront != blank %}
+{{ section.settings.storefront | image_url: width: 1600 | image_tag: class: 'uspa-storefront', alt: 'U.S. Polo Assn. Eastern Creek storefront', loading: 'lazy', widths: '480,720,960,1280,1600', sizes: '92vw' }}
+{% endif %}
+</section>
+{% assign has_summer_photos = false %}
+{% for block in section.blocks %}
+  {% if block.settings.photo != blank %}{% assign has_summer_photos = true %}{% break %}{% endif %}
+{% endfor %}
+{% if has_summer_photos or request.design_mode %}
+<section class="uspa-campaign" aria-labelledby="uspa-campaign-title">
+<h2 id="uspa-campaign-title">Summer Looks</h2>
+<div class="uspa-photos">
+{% for block in section.blocks %}
+  {% if block.settings.photo != blank %}
+    <div {{ block.shopify_attributes }}>
+      {{ block.settings.photo | image_url: width: 900 | image_tag: loading: 'lazy', widths: '320,480,640,900', sizes: '(max-width: 650px) 44vw, 28vw', alt: block.settings.description }}
+    </div>
+  {% endif %}
+{% endfor %}
+</div>
+</section>
+{% endif %}
+<section class="uspa-mailing" aria-labelledby="uspa-mailing-title">
+<div>
+<h2 id="uspa-mailing-title">Stay in the loop</h2>
+<p>Sign up for new collections, exclusive offers and news from U.S. Polo Assn. Australia.</p>
+</div>
+<div class="uspa-mailing-action">
+{% form 'customer', id: 'EasternCreekNewsletter' %}
+<input type="hidden" name="contact[tags]" value="newsletter">
+<label for="EasternCreekEmail">Email address</label>
+<div class="uspa-mailing-row">
+<input id="EasternCreekEmail" name="contact[email]" type="email" value="{{ form.email | escape }}" placeholder="Enter your email" autocomplete="email" required>
+<button class="uspa-button uspa-primary" type="submit">Sign up</button>
+</div>
+{% if form.errors %}<div role="alert">{{ form.errors | default_errors }}</div>{% endif %}
+{% if form.posted_successfully? %}<p role="status">{{ 'newsletter.success' | t }}</p>{% endif %}
+<p class="uspa-mailing-note">By signing up, you agree to receive marketing emails from U.S. Polo Assn. Australia. You can unsubscribe at any time.</p>
+{% endform %}
+</div>
+</section>
+</div>
+</div>
+{% schema %}
+{
+  "name": "Eastern Creek store",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "storefront",
+      "label": "Storefront image"
+    },
+    {
+      "type": "url",
+      "id": "directions_url",
+      "label": "Directions link"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "photo",
+      "name": "Summer look",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "photo",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "description",
+          "label": "Image description"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 6
+}
+{% endschema %}
+

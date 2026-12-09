@@ -9,166 +9,67 @@
  */
 {
   "sections": {
-    "main": {
-      "type": "main-page",
-      "disabled": true,
-      "settings": {
-        "padding_top": 28,
-        "padding_bottom": 28
-      }
-    },
-    "rich_text_qRM9aV": {
-      "type": "rich-text",
+    "eastern_creek": {
+      "type": "uspa-eastern-creek",
       "blocks": {
-        "text_whwRGR": {
-          "type": "text",
+        "look_1": {
+          "type": "photo",
           "settings": {
-            "text": "<p>OPENING 10AM MARCH 25TH 2026</p>"
+            "description": "Coral knit polo and white tie-front shirt",
+            "photo": "shopify://shop_images/65944_20251029_SS26_Charleston_S13_0306_6.jpg"
           }
         },
-        "heading_bawbpK": {
-          "type": "heading",
+        "look_2": {
+          "type": "photo",
           "settings": {
-            "heading": "JOIN US IN STORE",
-            "heading_size": "h1"
+            "description": "Navy knit vest and white skirt",
+            "photo": "shopify://shop_images/65972_20251029_SS26_Charleston_S13_1093.jpg"
           }
         },
-        "button_jb8Dik": {
-          "type": "button",
+        "look_3": {
+          "type": "photo",
           "settings": {
-            "button_label": "Get Directions",
-            "button_link": "https://www.google.com/maps/place/Eastern+Creek+Quarter+Shopping+Centre+-+ECQ/@-33.8301954,150.8585403,45349m/data=!3m1!1e3!4m10!1m2!2m1!1secq!3m6!1s0x6b129bc63a1196f1:0x3c6ea161d183aa9b!8m2!3d-33.7853061!4d150.8545183!15sCgNlY3FaBSIDZWNxkgEPc2hvcHBpbmdfY2VudGVymgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVU5QYkhGeWVXNTNSUkFC4AEA-gEECAAQSQ!16s%2Fg%2F11frt8b4hd?entry=ttu&g_ep=EgoyMDI2MDMxNS4wIKXMDSoASAFQAw%3D%3D",
-            "button_style_secondary": true,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": true
+            "description": "Blue shirts and summer shorts on a veranda",
+            "photo": "shopify://shop_images/65962_20251029_SS26_Charleston_S13_1011_1.jpg"
+          }
+        },
+        "look_4": {
+          "type": "photo",
+          "settings": {
+            "description": "Pastel striped polo and pale shirt with blue shorts",
+            "photo": "shopify://shop_images/66012_20251028_SS26_Charleston_S08_0355.jpg"
+          }
+        },
+        "look_5": {
+          "type": "photo",
+          "settings": {
+            "description": "Pale shirt and blue shorts",
+            "photo": "shopify://shop_images/66010_20251028_SS26_Charleston_S08_0310_1.jpg"
+          }
+        },
+        "look_6": {
+          "type": "photo",
+          "settings": {
+            "description": "Denim and short-sleeved striped shirts",
+            "photo": "shopify://shop_images/66219_20251028_SS26_Charleston_S09_0910_1.jpg"
           }
         }
       },
       "block_order": [
-        "text_whwRGR",
-        "heading_bawbpK",
-        "button_jb8Dik"
+        "look_1",
+        "look_2",
+        "look_3",
+        "look_4",
+        "look_5",
+        "look_6"
       ],
-      "name": "FIND US HERE",
       "settings": {
-        "desktop_content_position": "center",
-        "content_alignment": "center",
-        "color_scheme": "",
-        "full_width": true,
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
-    "image_with_text_QxzThc": {
-      "type": "image-with-text",
-      "blocks": {
-        "heading_4nHHGT": {
-          "type": "heading",
-          "settings": {
-            "heading": "Australia's first U.S. Polo Assn. store",
-            "heading_size": "h1"
-          }
-        },
-        "text_qgwdgf": {
-          "type": "text",
-          "settings": {
-            "text": "<p>U.S. Polo Assn.</p><p>159 Rooty Hill Road South</p><p>Shop 3215, ECQ Outlet Shopping Centre</p><p>EASTERN CREEK, NSW, 2766</p><p></p><p>Contact: customerservice@uspoloassn.com.au</p>",
-            "text_style": "body"
-          }
-        },
-        "button_CPB3tT": {
-          "type": "button",
-          "settings": {
-            "button_label": "Get Directions",
-            "button_link": "https://www.google.com/maps/place/Eastern+Creek+Quarter+Shopping+Centre+-+ECQ/@-33.8301954,150.8585403,45349m/data=!3m1!1e3!4m10!1m2!2m1!1secq!3m6!1s0x6b129bc63a1196f1:0x3c6ea161d183aa9b!8m2!3d-33.7853061!4d150.8545183!15sCgNlY3FaBSIDZWNxkgEPc2hvcHBpbmdfY2VudGVymgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVU5QYkhGeWVXNTNSUkFC4AEA-gEECAAQSQ!16s%2Fg%2F11frt8b4hd?entry=ttu&g_ep=EgoyMDI2MDMxNS4wIKXMDSoASAFQAw%3D%3D",
-            "button_style_secondary": true
-          }
-        }
-      },
-      "block_order": [
-        "heading_4nHHGT",
-        "text_qgwdgf",
-        "button_CPB3tT"
-      ],
-      "name": "t:sections.image-with-text.presets.name",
-      "settings": {
-        "image": "shopify://shop_images/Untitled_design_67_7f9a72cf-3405-425c-8045-b001529dae22.jpg",
-        "height": "adapt",
-        "desktop_image_width": "medium",
-        "layout": "image_first",
-        "image_behavior": "none",
-        "content_layout": "no-overlap",
-        "desktop_content_position": "top",
-        "desktop_content_alignment": "left",
-        "mobile_content_alignment": "left",
-        "section_color_scheme": "",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "custom_liquid_3giHB3": {
-      "type": "custom-liquid",
-      "disabled": true,
-      "name": "OPENING HOURS",
-      "settings": {
-        "custom_liquid": "<div style=\"padding: 30px 0 20px 40px;\">\n  <h2 style=\"font-size: 1.6em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 28px;\">Opening Hours</h2>\n  <table style=\"width: 100%; max-width: 720px; border-collapse: collapse; font-size: 1.15em;\">\n    <tbody>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333; width: 50%;\">Monday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">9:00am – 5:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333;\">Tuesday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">9:00am – 5:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333;\">Wednesday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">9:00am – 5:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333;\">Thursday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">9:00am – 5:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333;\">Friday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">9:00am – 5:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333;\">Saturday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">9:00am – 5:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; color: #333;\">Sunday</td><td style=\"padding: 14px 0; text-align: right; color: #333;\">9:00am – 5:00pm</td></tr>\n    </tbody>\n  </table>\n  <p style=\"font-size: 0.9em; color: #777; margin-top: 18px; line-height: 1.6;\">Hours may vary on public holidays.</p>\n</div>",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
-    "custom_liquid_Ht7e6U": {
-      "type": "custom-liquid",
-      "name": "OPENING HOURS",
-      "settings": {
-        "custom_liquid": "<style>\n  @media (max-width: 768px) {\n    .uspa-hours-wrap { padding-left: 0 !important; padding-right: 0 !important; display: flex; flex-direction: column; align-items: center; }\n    .uspa-hours-wrap h2 { text-align: center; }\n    .uspa-hours-wrap p { text-align: center; }\n    .uspa-hours-table { font-size: 1em !important; width: 90vw !important; max-width: 360px !important; }\n  }\n</style>\n<div class=\"uspa-hours-wrap\" style=\"padding: 30px 0 20px 60px; box-sizing: border-box;\">\n  <h2 style=\"font-size: 1.8em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 28px;\">Opening Hours</h2>\n  <table class=\"uspa-hours-table\" style=\"width: 100%; max-width: 680px; border-collapse: collapse; font-size: 1.2em;\">\n    <tbody>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333; width: 50%;\">Monday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">10:00am – 6:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333;\">Tuesday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">10:00am – 6:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333;\">Wednesday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">10:00am – 6:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333;\">Thursday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">10:00am – 7:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333;\">Friday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">10:00am – 7:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; color: #333;\">Saturday</td><td style=\"padding: 14px 0; border-bottom: 1px solid #e8e8e8; text-align: right; color: #333;\">9:00am – 5:00pm</td></tr>\n      <tr><td style=\"padding: 14px 0; color: #333;\">Sunday</td><td style=\"padding: 14px 0; text-align: right; color: #333;\">9:00am – 5:00pm</td></tr>\n    </tbody>\n  </table>\n  <p style=\"font-size: 0.9em; color: #777; margin-top: 18px; line-height: 1.6;\">Hours may vary on public holidays.</p>\n</div>",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
-    "custom_liquid_RPCqRV": {
-      "type": "custom-liquid",
-      "disabled": true,
-      "name": "HOW TO FIND US",
-      "settings": {
-        "custom_liquid": "<div style=\"padding: 30px 0 20px 40px;\">\n  <h2 style=\"font-size: 1.6em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 28px;\">How to Find Us</h2>\n  <div style=\"width: 100%; max-width: 720px; margin-bottom: 20px; line-height: 0;\">\n    <iframe src=\"https://www.google.com/maps/place/Eastern+Creek+Quarter+Shopping+Centre+-+ECQ/@-33.8301954,150.8585403,45349m/data=!3m1!1e3!4m10!1m2!2m1!1secq!3m6!1s0x6b129bc63a1196f1:0x3c6ea161d183aa9b!8m2!3d-33.7853061!4d150.8545183!15sCgNlY3FaBSIDZWNxkgEPc2hvcHBpbmdfY2VudGVymgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVU5QYkhGeWVXNTNSUkFC4AEA-gEECAAQSQ!16s%2Fg%2F11frt8b4hd?entry=ttu&g_ep=EgoyMDI2MDMxNS4wIKXMDSoASAFQAw%3D%3D\" width=\"100%\" height=\"320\" style=\"border: 1px solid #e8e8e8; display: block;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>\n  </div>\n  <a href=\"https://www.google.com/maps/place/Eastern+Creek+Quarter+Shopping+Centre+-+ECQ/@-33.8301954,150.8585403,45349m/data=!3m1!1e3!4m10!1m2!2m1!1secq!3m6!1s0x6b129bc63a1196f1:0x3c6ea161d183aa9b!8m2!3d-33.7853061!4d150.8545183!15sCgNlY3FaBSIDZWNxkgEPc2hvcHBpbmdfY2VudGVymgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVU5QYkhGeWVXNTNSUkFC4AEA-gEECAAQSQ!16s%2Fg%2F11frt8b4hd?entry=ttu&g_ep=EgoyMDI2MDMxNS4wIKXMDSoASAFQAw%3D%3D\" target=\"_blank\" rel=\"noopener\" style=\"display: inline-block; font-size: 0.9em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #fff; background: #000; padding: 12px 28px; text-decoration: none;\">Get Directions</a>\n  <p style=\"font-size: 0.9em; color: #777; margin-top: 18px; line-height: 1.7; max-width: 720px;\">Eastern Creek Quarter Shopping Centre · Eastern Creek NSW 2766<br>Approx. 45 min from Sydney CBD via M7.</p>\n</div>",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
-    "custom_liquid_zELKCY": {
-      "type": "custom-liquid",
-      "name": "HOW TO FIND US",
-      "settings": {
-        "custom_liquid": "<style>\n  @media (max-width: 768px) {\n    .uspa-map-wrap { padding-left: 16px !important; padding-right: 16px !important; }\n    .uspa-map-wrap iframe { height: 220px !important; }\n  }\n</style>\n<div class=\"uspa-map-wrap\" style=\"padding: 30px 40px 20px 40px; box-sizing: border-box;\">\n  <h2 style=\"font-size: 1.6em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 28px;\">How to Find Us</h2>\n  <div style=\"width: 100%; margin-bottom: 20px; line-height: 0;\">\n    <iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3013.9467657514847!2d150.8536268!3d-33.781203!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b129bc63a1196f1%3A0x3c6ea161d183aa9b!2sECQ%20Outlet%20-%20Eastern%20Creek%20Quarter!5e1!3m2!1sen!2sau!4v1774332806051!5m2!1sen!2sau\" width=\"100%\" height=\"320\" style=\"border: 1px solid #e8e8e8; display: block; max-width: 100%;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>\n  </div>\n  <a href=\"https://www.google.com/maps/place/Eastern+Creek+Quarter+Shopping+Centre+-+ECQ/@-33.8301954,150.8585403,45349m/data=!3m1!1e3!4m10!1m2!2m1!1secq!3m6!1s0x6b129bc63a1196f1:0x3c6ea161d183aa9b!8m2!3d-33.7853061!4d150.8545183!15sCgNlY3FaBSIDZWNxkgEPc2hvcHBpbmdfY2VudGVymgEkQ2hkRFNVaE5NRzluUzBWSlEwRm5TVU5QYkhGeWVXNTNSUkFC4AEA-gEECAAQSQ!16s%2Fg%2F11frt8b4hd?entry=ttu&g_ep=EgoyMDI2MDMxNS4wIKXMDSoASAFQAw%3D%3D\" target=\"_blank\" rel=\"noopener\" style=\"display: inline-block; font-size: 0.9em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #fff; background: #000; padding: 12px 28px; text-decoration: none;\">Get Directions</a>\n  <p style=\"font-size: 0.9em; color: #777; margin-top: 18px; line-height: 1.7;\">Eastern Creek Quarter Shopping Centre · Eastern Creek NSW 2766<br>Approx. 45 min from Sydney CBD via M7.</p>\n</div>",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
-      }
-    },
-    "custom_liquid_qWQ6h3": {
-      "type": "custom-liquid",
-      "name": "SHOP ONLINE",
-      "settings": {
-        "custom_liquid": "<div style=\"margin: 0 0 0 0;\">\n  <img src=\"https://uspoloassn.com.au/cdn/shop/files/uspoloassn-stripe-2000x30.png?v=1745218876&width=2000\" alt=\"\" style=\"width: 100%; display: block;\">\n</div>\n<div style=\"padding: 30px 0 20px 40px;\">\n  <h2 style=\"font-size: 1.6em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 16px;\">Can't make it in store?</h2>\n  <p style=\"font-size: 1.05em; color: #555; line-height: 1.7; margin: 0 0 28px; max-width: 600px;\">Shop the full U.S. Polo Assn. collection online. Delivery available across Australia.</p>\n  <a href=\"https://uspoloassn.com.au/collections/apd30\" style=\"display: inline-block; font-size: 0.9em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: #fff; background: #000; padding: 12px 28px; text-decoration: none;\">Shop Online</a>\n</div>",
-        "color_scheme": "",
-        "padding_top": 40,
-        "padding_bottom": 52
+        "storefront": "shopify://shop_images/Untitled_design_67_7f9a72cf-3405-425c-8045-b001529dae22.jpg",
+        "directions_url": "https://www.google.com/maps/dir/?api=1&destination=U.S.%20Polo%20Assn.%2C%20Shop%203215%20ECQ%20Outlet%2C%20159%20Rooty%20Hill%20Road%20South%2C%20Eastern%20Creek%20NSW%202766"
       }
     }
   },
   "order": [
-    "main",
-    "rich_text_qRM9aV",
-    "image_with_text_QxzThc",
-    "custom_liquid_3giHB3",
-    "custom_liquid_Ht7e6U",
-    "custom_liquid_RPCqRV",
-    "custom_liquid_zELKCY",
-    "custom_liquid_qWQ6h3"
+    "eastern_creek"
   ]
 }
