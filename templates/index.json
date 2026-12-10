@@ -297,6 +297,10 @@
         "image_slide_DTVnmq",
         "image_slide_FAMgL7"
       ],
+      "custom_css": [
+        "h2 {font-size: 32px;}",
+        "@media (max-width: 767px) {.carousel-control-prev, .carousel-control-next {width: 44px; } .carousel .slider-button {width: 44px; height: 44px; } }"
+      ],
       "settings": {
         "slide_interval": 5000,
         "button_font_size": 23
