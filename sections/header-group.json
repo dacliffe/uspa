@@ -416,11 +416,37 @@
         "announcement_mKWwM9"
       ],
       "disabled": true,
-      "name": "t:sections.announcement-bar.presets.name",
+      "name": "TAF 15% Announcement bar",
       "settings": {
         "auto_rotate": false,
         "change_slides_speed": 5,
         "color_scheme": "scheme-1",
+        "show_line_separator": true,
+        "show_social": false,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "announcement_bar_bbKGMq": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_eRHapM": {
+          "type": "announcement",
+          "name": "Cutoff Announcement",
+          "settings": {
+            "text": "Last chance to order for Christmas in some states. Check your cutoff.",
+            "link": "shopify://pages/delivery-cutoff"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_eRHapM"
+      ],
+      "name": "t:sections.announcement-bar.presets.name",
+      "settings": {
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "color_scheme": "scheme-055eabee-0096-4320-8a98-d4178b3ba047",
         "show_line_separator": true,
         "show_social": false,
         "enable_country_selector": false,
@@ -433,6 +459,7 @@
     "header",
     "announcement_bar_7t46mh",
     "announcement_bar_qQdiXV",
-    "announcement_bar_fiRmid"
+    "announcement_bar_fiRmid",
+    "announcement_bar_bbKGMq"
   ]
 }
