@@ -133,7 +133,6 @@
         "image_slide_adVe36": {
           "type": "image_slide",
           "name": "Hero",
-          "disabled": true,
           "settings": {
             "desktop_image": "shopify://shop_images/DESKTOP_WEB_HERO_11.png",
             "mobile_image": "shopify://shop_images/MOBILE_WEB_HERO_11.png",
@@ -144,7 +143,7 @@
             "mobile_vertical_alignment": "middle",
             "mobile_horizontal_alignment": "center",
             "mobile_content_alignment": "center",
-            "title": "GIFTING FAVOURITES",
+            "title": "BOXING DAY | NEW ARRIVALS",
             "subtitle": "30% OFF*",
             "subtitle_font_size": 36,
             "mobile_subtitle_font_size": 30,
@@ -187,6 +186,7 @@
         "image_slide_DTVnmq": {
           "type": "image_slide",
           "name": "Gift Guide",
+          "disabled": true,
           "settings": {
             "desktop_image": "shopify://shop_images/DESKTOP_WEB_HERO_3.png",
             "mobile_image": "shopify://shop_images/MOBILE_WEB_HERO_2.png",
