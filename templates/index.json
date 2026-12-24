@@ -132,7 +132,6 @@
         "image_slide_LzEwfe": {
           "type": "image_slide",
           "name": "Hero",
-          "disabled": true,
           "settings": {
             "desktop_image": "shopify://shop_images/Scarlet_herringbone_tartan_banner-2.png",
             "mobile_image": "shopify://shop_images/Cranberry_red_herringbone_banner-1.png",
